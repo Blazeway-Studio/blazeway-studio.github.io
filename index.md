@@ -11,4 +11,4 @@ Record road trips and share them as map cards. Available for Android and iOS.
 
 ## Support
 
-Questions or problems? Email [AndrewWijaya888@gmail.com](mailto:AndrewWijaya888@gmail.com).
+Questions or problems? Email [studioblazeway@gmail.com](mailto:studioblazeway@gmail.com).

@@ -97,4 +97,4 @@ If we change how the app handles data, we will update this page and change the e
 ## 12. Contact
 
 **Blazeway Studio**, Singapore
-Email: [AndrewWijaya888@gmail.com](mailto:AndrewWijaya888@gmail.com)
+Email: [studioblazeway@gmail.com](mailto:studioblazeway@gmail.com)

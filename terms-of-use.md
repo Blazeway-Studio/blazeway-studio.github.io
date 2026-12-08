@@ -57,4 +57,4 @@ These terms are governed by the laws of Singapore. This doesn't take away any ma
 ## 11. Contact
 
 **Blazeway Studio**, Singapore
-Email: [AndrewWijaya888@gmail.com](mailto:AndrewWijaya888@gmail.com)
+Email: [studioblazeway@gmail.com](mailto:studioblazeway@gmail.com)
